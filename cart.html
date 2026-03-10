@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <title>Loving Homes</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <div class="text-logo">
+                <span>فندق للكلاب</span>
+                <img src="images/icon_dog.png" alt="Dog Icon" class="dog-icon">
+            </div>
+            <div class="nav-font-tools">
+                <span>تغيير أو تصغير الخط</span>
+                <button class="icon-btn" type="button" onclick="increaseFont()" title="تكبير الخط">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                <button class="icon-btn" type="button" onclick="decreaseFont()" title="تصغير الخط">
+                        <i class="fa-solid fa-minus"></i>
+                    </button>
+            </div>
+            <div class="nav-cart">
+                <a href="cart.html">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+            <nav class="nav-links" id="nav-links">
+                <a href="contact.html">تواصل</a>
+                <a href="packages.html">الحزم</a>
+                <a href="store.html">المتجر</a>
+                <a href="index.html">الرئيسية</a>
+            </nav>
+            <div class="nav-reader">
+                <span>تشغيل القارئ</span>
+                <button class="icon-btn" type="button" onclick="toggleReader()" title="تشغيل القارئ">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+            </div>
+            <div class="brand-logo">
+                <img src="images/logo.png" alt="LOVING HOMES">
+            </div>
+        </div>
+    </header>
+    <button class="hamburger" onclick="toggleMenu()" title="القائمة">☰</button>
+    <main class="container">
+        <section class="section">
+            <div class="cart-layout">
+                <div class="cart-box">
+                    <h1>السلة</h1>
+                    <p id="cart-empty" class="notice" style="display:none">السلة فارغة حاليا</p>
+
+                    <div class="table-wrap" id="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>العنصر</th>
+                                    <th>السعر</th>
+                                    <th>الكمية</th>
+                                    <th>الإجمالي</th>
+                                    <th>حذف</th>
+                                </tr>
+                            </thead>
+                            <tbody id="cart-items"></tbody>
+                        </table>
+                    </div>
+                </div>
+                <aside class="summary-box">
+                    <h2>ملخص الأسعار</h2>
+                    <div class="summary-line">
+                        <span>المجموع الفرعي</span>
+                        <strong id="summary-subtotal">0.00 $</strong>
+                    </div>
+                    <div class="summary-line">
+                        <span>الضريبة</span>
+                        <strong id="summary-fees">0.00 $</strong>
+                    </div>
+                    <div class="summary-line total">
+                        <span>المجموع الكلي</span>
+                        <strong id="summary-total">0.00 $</strong>
+                    </div>
+                    <a class="btn block" href="checkout.html">متابعة الحجز</a>
+                </aside>
+            </div>
+        </section>
+    </main>
+    <script src="javascript/main.js"></script>
+    </main>
+    <script src="main.js"></script>
+</body>
+
+</html>

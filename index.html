@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <title>Loving Homes</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <div class="text-logo">
+                <span>فندق للكلاب</span>
+                <img src="images/icon_dog.png" alt="Dog Icon" class="dog-icon">
+            </div>
+            <div class="nav-font-tools">
+                <span>تغيير أو تصغير الخط</span>
+                <button class="icon-btn" type="button" onclick="increaseFont()" title="تكبير الخط">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                <button class="icon-btn" type="button" onclick="decreaseFont()" title="تصغير الخط">
+                        <i class="fa-solid fa-minus"></i>
+                    </button>
+            </div>
+            <div class="nav-cart">
+                <a href="cart.html">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+            <nav class="nav-links" id="nav-links">
+                <a href="contact.html">تواصل</a>
+                <a href="packages.html">الحزم</a>
+                <a href="store.html">المتجر</a>
+                <a href="index.html">الرئيسية</a>
+            </nav>
+            <nav class="hamburger" onclick="toggleMenu()" title="القائمة">☰</nav>
+            <div class="nav-reader">
+                <span>تشغيل القارئ</span>
+                <button class="icon-btn" type="button" onclick="toggleReader()" title="تشغيل القارئ">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+            </div>
+            <div class="brand-logo">
+                <img src="images/logo.png" alt="LOVING HOMES">
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero section">
+            <div class="card center">
+                <h1 class="hero-title">فندق فاخر ومريح للكلاب في هونغ كونغ</h1>
+                <p>نوفر بيئة إقامة مريحة وآمنة مع خدمات يومية للعناية، الترفيه، والراحة، ليحصل كلبك على تجربة هادئة وممتعة.</p>
+                <div class="hero-actions">
+                    <a class="btn" href="contact.html" , class="card center">تواصل معنا</a>
+                    <a class="btn" href="packages.html">استعرض الحزم</a>
+                </div>
+            </div>
+            <div class="card center">
+                <img class="hero-image" src="images/dog-bed.jpg" alt="كلب على السرير">
+            </div>
+        </section>
+        <section class="section">
+            <h2 class="section-title">المزايا الرئيسية</h2>
+            <div class="grid-4">
+                <article class="card center">
+                    <div class="icon-circle"><i class="fa-solid fa-paw"></i></div>
+                    <h3>رعاية بيطرية 24/7</h3>
+                    <p>فريق بيطري متخصص متواجد على مدار الساعة لمراقبة الحالة الصحية والتدخل الفوري عند الضرورة</p>
+                </article>
+                <article class="card center">
+                    <div class="icon-circle"><i class="fa-solid fa-tree"></i></div>
+                    <h3>مساحات خارجية واسعة</h3>
+                    <p>حدائق خضراء مؤمنة بالكامل تتيح لكلبك الجري واللعب بحرية تحت إشراف مدربين محترفين</p>
+                </article>
+                <article class="card center">
+                    <div class="icon-circle"><i class="fa-solid fa-scissors"></i></div>
+                    <h3>منتجع وحلاقة</h3>
+                    <p>جلسات دلال تشمل الحمام العلاجي، قص الشعر، وتقليم الأظافر ليعود إليك صديقك بمظهر رائع ورائحة منعشة</p>
+                </article>
+                <article class="card center">
+                    <div class="icon-circle"><i class="fa-solid fa-bed"></i></div>
+                    <h3>غرف إقامة فاخرة</h3>
+                    <p>أجنحة ملكية مصممة بعناية لتوفير أقصى درجات الراحة والخصوصية، مع نظام تحكم بالحرارة لضمان نوم هادئ</p>
+                </article>
+            </div>
+        </section>
+        <section class="section">
+            <h2 class="section-title">حزمنا</h2>
+            <div class="grid-3">
+                <div class="info-box">
+                    <h3>الحزمة اليوم</h3>
+                    <ul>
+                        <li>المشي مرتين يوميا</li>
+                        <li>منطقة لعب خارجية</li>
+                        <li>مسار الرشاقة</li>
+                        <li>حفر حفرة في الرمل</li>
+                    </ul>
+                </div>
+                <div class="info-box">
+                    <h3>الحزمة الكلاسيكية</h3>
+                    <ul>
+                        <li>المشي ثالثة مرات/ ممارسة ثالثة أنشطة يوميا</li>
+                        <li>حظيرة لعب داخلية</li>
+                        <li>منطقة الاسترخاء</li>
+                        <li>جلسة حالقة وتنظيف</li>
+                    </ul>
+                </div>
+                <div class="info-box">
+                    <h3>الحزمة المميزة</h3>
+                    <ul>
+                        <li>المشي أربعة مرات/ ممارسة أربعة أنشطة يوميا</li>
+                        <li>مساحة عشب خاصة</li>
+                        <li>مكافآت</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <h2 class="section-title">الخدمات</h2>
+            <div class="services-row">
+                <div class="service-short">تمشية في الغابات</div>
+                <div class="service-short">مساحة عشب خاصة</div>
+                <div class="service-short">حضيرة لعب داخلية</div>
+                <div class="service-short">غرف بتدفئة/تبريد</div>
+            </div>
+        </section>
+        <section>
+            <!-- قسم الموقع -->
+            <h2 class="section-title">موقع</h2>
+            <!-- عنوان القسم -->
+            <div class="map-box">
+                <!--  الخريطة -->
+                <iframe class="map-frame" src="https://www.google.com/maps?q=Hong+Kong&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <!-- إطار الخريطة من Google Maps -->
+                <a class="btn" target="_blank" href="https://www.google.com/maps/place/%D9%87%D9%88%D9%86%D8%AC+%D9%83%D9%88%D9%86%D8%AC%E2%80%AD/data=!4m2!3m1!1s0x3403e2eda332980f:0xf08ab3badbeac97c?sa=X&ved=1t:155783&ictx=111">إظهار الموقع على الخريطة</a>
+                <!-- رابط لفتح الخريطة في نافذة جديدة -->
+            </div>
+        </section>
+    </main>
+    <script src="../javascript/main.js"></script>
+    </main>
+
+    </main>
+    <script src="main.js"></script>
+</body>
+
+</html>

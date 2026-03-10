@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <title>المتجر</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <div class="text-logo">
+                <span>فندق للكلاب</span>
+                <img src="images/icon_dog.png" alt="Dog Icon" class="dog-icon">
+            </div>
+            <div class="nav-font-tools">
+                <span>تغيير أو تصغير الخط</span>
+                <button class="icon-btn" type="button" onclick="increaseFont()" title="تكبير الخط">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                <button class="icon-btn" type="button" onclick="decreaseFont()" title="تصغير الخط">
+                        <i class="fa-solid fa-minus"></i>
+                    </button>
+            </div>
+            <div class="nav-cart">
+                <a href="cart.html">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+            <nav class="nav-links" id="nav-links">
+                <a href="contact.html">تواصل</a>
+                <a href="packages.html">الحزم</a>
+                <a href="store.html">المتجر</a>
+                <a href="index.html">الرئيسية</a>
+            </nav>
+            <nav class="hamburger" onclick="toggleMenu()" title="القائمة">☰</nav>
+            <div class="nav-reader">
+                <span>تشغيل القارئ</span>
+                <button class="icon-btn" type="button" onclick="toggleReader()" title="تشغيل القارئ">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+            </div>
+            <div class="brand-logo">
+                <img src="images/logo.png" alt="LOVING HOMES">
+            </div>
+        </div>
+    </header>
+
+
+    <section class="section store-page">
+        <div class="store-intro">
+            <h1>الخدمات والمرافق</h1>
+            <p>اختر الخدمة المناسبة لكلبك وأضفها مباشرة إلى السلة.</p>
+        </div>
+        <div class="store-grid">
+            <article class="store-card">
+                <div class="store-card-icon">
+                    <i class="fa-solid fa-scissors"></i>
+                </div>
+                <img src="images/grooming.jpg" alt="حلاقة الكلاب">
+                <div class="store-card-body">
+                    <h3>حلاقة الكلاب</h3>
+                    <p>تنظيف، ترتيب الفرو، وقص دقيق للحفاظ على نظافة الكلب ومظهره الصحي.</p>
+                    <div class="price">30 $</div>
+                    <div class="inline-actions">
+                        <a class="btn" href="service-grooming.html">تفاصيل الخدمة</a>
+                        <button class="btn" onclick="addToCart('حلاقة الكلاب',30,'service')">أضف إلى السلة</button>
+                    </div>
+                </div>
+            </article>
+            <article class="store-card">
+                <div class="store-card-icon">
+                    <i class="fa-solid fa-door-open"></i>
+                </div>
+                <img src="images/room.jpg" alt="غرفة بتدفئة وتبريد">
+                <div class="store-card-body">
+                    <h3>غرفة بتدفئة/تبريد</h3>
+                    <p>غرفة داخلية مريحة بدرجة حرارة مناسبة مع مساحة منظمة للراحة والنوم.</p>
+                    <div class="price">60 $</div>
+                    <div class="inline-actions">
+                        <a class="btn" href="service-room.html">تفاصيل الخدمة</a>
+                        <button class="btn" onclick="addToCart('غرفة بتدفئة/تبريد',60,'service')">أضف إلى السلة</button>
+                    </div>
+                </div>
+            </article>
+            <article class="store-card">
+                <div class="store-card-icon">
+                    <i class="fa-solid fa-car"></i>
+                </div>
+                <img src="images/transport.jpg" alt="خدمة التوصيل">
+                <div class="store-card-body">
+                    <h3>خدمة توصيل من وإلى</h3>
+                    <p>نقل منظم وآمن من المنزل إلى الفندق والعكس وفق مواعيد مرنة.</p>
+                    <div class="price">20 $</div>
+                    <div class="inline-actions">
+                        <a class="btn" href="service-transport.html">تفاصيل الخدمة</a>
+                        <button class="btn" onclick="addToCart('خدمة توصيل من وإلى',20,'service')">أضف إلى السلة</button>
+                    </div>
+                </div>
+            </article>
+            <article class="store-card">
+                <div class="store-card-icon">
+                    <i class="fa-solid fa-person-hiking"></i>
+                </div>
+                <img src="images/walking.jpg" alt="التمشية في الغابة">
+                <div class="store-card-body">
+                    <h3>التمشية في الغابة</h3>
+                    <p>نزهات خارجية تساعد على النشاط البدني والاسترخاء في مسار آمن.</p>
+                    <div class="price">25 $</div>
+                    <div class="inline-actions">
+                        <a class="btn" href="service-walking.html">تفاصيل الخدمة</a>
+                        <button class="btn" onclick="addToCart('التمشية في الغابة',25,'service')">أضف إلى السلة</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+
+    <section class="contact-cta">
+        <h2>هل لديك أسئلة؟ تواصل معنا</h2>
+        <a class="btn" href="contact.html">اتصل بنا</a>
+    </section>
+    </main>
+    <script src="../javascript/main.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

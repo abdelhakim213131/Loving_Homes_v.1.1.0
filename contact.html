@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <title>Loving Homes</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <div class="text-logo">
+                <span>فندق للكلاب</span>
+                <img src="images/icon_dog.png" alt="Dog Icon" class="dog-icon">
+            </div>
+            <div class="nav-font-tools">
+                <span>تغيير أو تصغير الخط</span>
+                <button class="icon-btn" type="button" onclick="increaseFont()" title="تكبير الخط">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                <button class="icon-btn" type="button" onclick="decreaseFont()" title="تصغير الخط">
+                        <i class="fa-solid fa-minus"></i>
+                    </button>
+            </div>
+            <div class="nav-cart">
+                <a href="cart.html">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+            <nav class="nav-links" id="nav-links">
+                <a href="contact.html">تواصل</a>
+                <a href="packages.html">الحزم</a>
+                <a href="store.html">المتجر</a>
+                <a href="index.html">الرئيسية</a>
+            </nav>
+            <nav class="hamburger" onclick="toggleMenu()" title="القائمة">☰</nav>
+            <div class="nav-reader">
+                <span>تشغيل القارئ</span>
+                <button class="icon-btn" type="button" onclick="toggleReader()" title="تشغيل القارئ">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+            </div>
+            <div class="brand-logo">
+                <img src="images/logo.png" alt="LOVING HOMES">
+            </div>
+        </div>
+    </header>
+    <main class="container">
+        <!-- بداية المحتوى الرئيسي للصفحة -->
+        <section class="section contact-page">
+            <h1 class="section-title">تواصل معنا</h1>
+            <!-- عنوان الصفحة -->
+            <div class="contact-top">
+                <div class="mini-box">
+                    <!-- مربع معلومات البريد الإلكتروني -->
+                    <h3>البريد الإلكتروني</h3>
+                    <p>info@doghotel.com</p>
+                </div>
+                <div class="mini-box">
+                    <!-- مربع معلومات رقم الهاتف -->
+                    <h3>رقم الهاتف</h3>
+                    <p>+85212345678</p>
+                </div>
+            </div>
+            <!-- نهاية قسم المعلومات السريعة -->
+            <div class="faq-box">
+                <h2 class="section-title" style="margin-top:0">الأسئلة الشائعة</h2>
+                <!-- عنوان القسم -->
+                <div class="faq-item">
+                    <h3>ما هي ساعات العمل؟</h3>
+                    <!-- السؤال -->
+                    <p>نحن متواجدون على مدار الساعه طوال أيام الأسبوع لخدمة كلبك وضمان راحته وسلامته</p>
+                    <!-- الإجابة -->
+                </div>
+                <div class="faq-item">
+                    <h3>هل تتوفر خدمة توصيل؟</h3>
+                    <p>نعم، نوفر خدمة التوصيل والاستقبال للباقات الفاخرة. يمكنك طلب هذه الخدمة عند الحجز</p>
+                </div>
+                <div class="faq-item">
+                    <h3>ما هي المستندات المطلوبة؟</h3>
+                    <p>نطلب شهادة التطعيم الحديثة وأي سجلات طبية خاصة بكلبك لضمان سلامته وسلامة الكلاب الأخرى</p>
+                </div>
+                <div class="faq-item">
+                    <h3>هل يمكنني زيارة كلبي أثناء الإقامة؟</h3>
+                    <p>بالتأكيد! نرحب بزيارتك في أي وقت خلال ساعات العمل. نوصي بالاتصال مسبقًا لتنسيق الزيارة</p>
+                </div>
+                <div class="faq-item">
+                    <h3>ماذا لو كان كلبي يحتاج إلى نظام غذائي خاص؟</h3>
+                    <p>يمكننا استيعاب أي احتياجات غذائية خاصة. فقط أخبرنا عند الحجز وسنوفر النظام الغذائي المناسب</p>
+                </div>
+                <div class="faq-item">
+                    <h3>هل تقبلون جميع السلالات؟</h3>
+                    <p>نستقبل معظم السلالات مع ضرورة تزويدنا بالمعلومات الأساسية عن السلوك والاحتياجات.</p>
+                </div>
+            </div>
+            <!-- نهاية قسم الأسئلة الشائعة -->
+            <form class="form-box" onsubmit="handleContactSubmit(event)">
+                <!-- نموذج التواصل -->
+                <h2>أرسل لنا رسالة</h2>
+                <!-- عنوان النموذج -->
+                <div>
+                    <!-- حقل الاسم -->
+                    <label for="contact-name">الاسم</label>
+
+                    <input id="contact-name" type="text" placeholder="أدخل اسمك">
+                    <!-- = الإدخال -->
+                </div>
+                <div>
+                    <!-- حقل البريد الإلكتروني -->
+                    <label for="contact-email">البريد الإلكتروني</label>
+                    <!-- تسمية الحقل -->
+                    <input id="contact-email" type="email" placeholder="البريد الإلكتروني">
+                    <!-- حقل الإدخال -->
+                </div>
+                <div>
+                    <!-- حقل الرسالة -->
+                    <label for="contact-message">الرسالة</label>
+                    <!-- تسمية الحقل -->
+                    <textarea id="contact-message" placeholder="اكتب رسالتك هنا"></textarea>
+                    <!-- منطقة النص -->
+                </div>
+                <button class="btn" type="submit">إرسال الرسالة</button>
+                <!-- زر إرسال النموذج -->
+            </form>
+        </section>
+    </main>
+    <script src="../javascript/main.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- ربط مكتبة EmailJS -->
+    </main>
+    <script src="main.js"></script>
+</body>
+
+</html>

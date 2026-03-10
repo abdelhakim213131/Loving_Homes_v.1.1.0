@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <title>الدفع</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <div class="text-logo">
+                <span>فندق للكلاب</span>
+                <img src="images/icon_dog.png" alt="Dog Icon" class="dog-icon">
+            </div>
+            <div class="nav-font-tools">
+                <span>تغيير أو تصغير الخط</span>
+                <button class="icon-btn" type="button" onclick="increaseFont()" title="تكبير الخط">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                <button class="icon-btn" type="button" onclick="decreaseFont()" title="تصغير الخط">
+                        <i class="fa-solid fa-minus"></i>
+                    </button>
+            </div>
+            <div class="nav-cart">
+                <a href="cart.html">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+            <nav class="nav-links" id="nav-links">
+                <a href="contact.html">تواصل</a>
+                <a href="packages.html">الحزم</a>
+                <a href="store.html">المتجر</a>
+                <a href="index.html">الرئيسية</a>
+            </nav>
+            <div class="nav-reader">
+                <span>تشغيل القارئ</span>
+                <button class="icon-btn" type="button" onclick="toggleReader()" title="تشغيل القارئ">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+            </div>
+            <div class="brand-logo">
+                <img src="images/logo.png" alt="LOVING HOMES">
+            </div>
+        </div>
+    </header>
+    <main class="container">
+        <section class="section">
+            <div class="checkout-layout">
+                <form class="form-box" onsubmit="handleCheckoutSubmit(event)">
+                    <h1>الدفع الآمن والمضمون</h1>
+                    <div class="form-grid-2">
+                        <div>
+                            <label for="owner-name">اسم المالك</label>
+                            <input id="owner-name" type="text" placeholder="اسم المالك">
+                        </div>
+                        <div>
+                            <label for="owner-email">البريد الإلكتروني</label>
+                            <input id="owner-email" type="email" placeholder="البريد الإلكتروني">
+                        </div>
+                    </div>
+                    <div class="form-grid-2">
+                        <div>
+                            <label for="dog-name">اسم الكلب</label>
+                            <input id="dog-name" type="text" placeholder="اسم الكلب">
+                        </div>
+                        <div>
+                            <label for="dog-breed">سلالة الكلب</label>
+                            <input id="dog-breed" type="text" placeholder="سلالة الكلب">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="dog-notes">ملاحظات أو احتياجات خاصة</label>
+                        <textarea id="dog-notes" placeholder="اكتب أي ملاحظات مهمة هنا"></textarea>
+                    </div>
+                    <div class="form-grid-2">
+                        <div>
+                            <label for="card-holder">اسم حامل البطاقة</label>
+                            <input id="card-holder" type="text" placeholder="اسم حامل البطاقة">
+                        </div>
+                        <div>
+                            <label for="card-number">رقم البطاقة</label>
+                            <input id="card-number" type="text" placeholder="رقم البطاقة">
+                        </div>
+                    </div>
+                    <div class="form-grid-2">
+                        <div>
+                            <label for="card-expiry">تاريخ الانتهاء (MM/YY)</label>
+                            <input id="card-expiry" type="text" placeholder="MM/YY">
+                        </div>
+                        <div>
+                            <label for="card-cvv">رمز التحقق (CVV)</label>
+                            <input id="card-cvv" type="text" placeholder="CVV">
+                        </div>
+                    </div>
+                    <div class="form-grid-2">
+                        <div>
+                            <label>
+                                    <input type="radio" name="payment-method" checked> بطاقة ائتمان
+                                </label>
+                        </div>
+                        <div>
+                            <label>
+                                    <input type="radio" name="payment-method"> الدفع النقدي عند الوصول
+                                </label>
+                        </div>
+                    </div>
+                    <button class="btn block" type="submit">تأكيد الدفع</button>
+                </form>
+                <aside class="summary-box">
+                    <h2>ملخص الفاتورة النهائية</h2>
+                    <div class="summary-line">
+                        <span>المجموع الفرعي</span>
+                        <strong id="checkout-subtotal">0.00 $</strong>
+                    </div>
+                    <div class="summary-line">
+                        <span>الضريبة/الرسوم</span>
+                        <strong id="checkout-fees">0.00 $</strong>
+                    </div>
+                    <div class="summary-line total">
+                        <span>المجموع الكلي</span>
+                        <strong id="checkout-total">0.00 $</strong>
+                    </div>
+                    <p class="notice">يرجى التأكد من صحة البيانات قبل تأكيد الطلب.</p>
+                </aside>
+            </div>
+        </section>
+    </main>
+    <script src="../javascript/main.js"></script>
+    </main>
+    <script src="main.js"></script>
+</body>
+
+</html>
